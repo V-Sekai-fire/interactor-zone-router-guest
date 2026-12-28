@@ -8,7 +8,7 @@ It is the model a relay is held to: `transport-zone-relay` replays the trace thi
 
 ## What is here
 
-- `router.sgd`: four slots, two frames a slot. A half takes one frame in 5 ticks with a burst of two, on the router's own clock; a frame beyond that is counted and not stored.
+- `guest/router.sgd`: four slots, two frames a slot. A half takes one frame in 5 ticks with a burst of two, on the router's own clock; a frame beyond that is counted and not stored.
 - `tests/router_trace.gd`: writes every call and every answer of a scripted scenario to a file that a relay in another language replays. `transport-zone-relay` is held to it.
 - `docs/router-trace.md`: the file format, the scenario and the controls.
 
